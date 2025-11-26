@@ -1,0 +1,186 @@
+{
+  "productos": [
+    {
+      "id": 101,
+      "nombre": "Teclado Mecánico RGB",
+      "precio": 74.99,
+      "stock": 120,
+      "categoria": "periférico"
+    },
+    {
+      "id": 102,
+      "nombre": "Monitor 27\" UHD",
+      "precio": 299.99,
+      "stock": 45,
+      "categoria": "pantalla"
+    },
+    {
+      "id": 103,
+      "nombre": "Mouse Inalámbrico Pro",
+      "precio": 34.99,
+      "stock": 200,
+      "categoria": "periférico"
+    },
+    {
+      "id": 104,
+      "nombre": "Portátil 15\" Pro",
+      "precio": 1000.0,
+      "stock": 18,
+      "categoria": "laptop"
+    },
+    {
+      "id": 105,
+      "nombre": "Headset Gamer 7.1",
+      "precio": 89.99,
+      "stock": 0,
+      "categoria": "audio"
+    },
+    {
+      "id": 106,
+      "nombre": "Impresora Láser WiFi",
+      "precio": 159.99,
+      "stock": 32,
+      "categoria": "impresoras"
+    },
+    {
+      "id": 107,
+      "nombre": "Router WiFi 6 AX3000",
+      "precio": 129.99,
+      "stock": 50,
+      "categoria": "redes"
+    },
+    {
+      "id": 108,
+      "nombre": "Disco SSD 1TB NVMe",
+      "precio": 99.99,
+      "stock": 80,
+      "categoria": "almacenamiento"
+    },
+    {
+      "id": 109,
+      "nombre": "Tarjeta Gráfica RTX 4060",
+      "precio": 459.99,
+      "stock": 12,
+      "categoria": "componentes"
+    },
+    {
+      "id": 110,
+      "nombre": "Webcam HD Pro",
+      "precio": 70.0,
+      "stock": 140,
+      "categoria": "periférico"
+    },
+    {
+      "id": 111,
+      "nombre": "Altavoces Estéreo USB",
+      "precio": 24.99,
+      "stock": 300,
+      "categoria": "audio"
+    },
+    {
+      "id": 112,
+      "nombre": "Tablet 10\" HD",
+      "precio": 189.99,
+      "stock": 27,
+      "categoria": "tablets"
+    },
+    {
+      "id": 113,
+      "nombre": "Base Refrigerante para Portátil",
+      "precio": 29.99,
+      "stock": 85,
+      "categoria": "accesorios"
+    },
+    {
+      "id": 114,
+      "nombre": "Switch Gigabit 8 Puertos",
+      "precio": 39.99,
+      "stock": 65,
+      "categoria": "redes"
+    },
+    {
+      "id": 115,
+      "nombre": "Cámara de Seguridad WiFi",
+      "precio": 69.99,
+      "stock": 47,
+      "categoria": "seguridad"
+    },
+    {
+      "id": 116,
+      "nombre": "Hub USB-C 6 en 1",
+      "precio": 49.99,
+      "stock": 90,
+      "categoria": "accesorios"
+    },
+    {
+      "id": 117,
+      "nombre": "Teclado Inalámbrico Slim",
+      "precio": 39.99,
+      "stock": 170,
+      "categoria": "periférico"
+    },
+    {
+      "id": 118,
+      "nombre": "Mochila para Portátil 15\"",
+      "precio": 44.99,
+      "stock": 60,
+      "categoria": "accesorios"
+    },
+    {
+      "id": 119,
+      "nombre": "Monitor 24\" Full HD",
+      "precio": 159.99,
+      "stock": 33,
+      "categoria": "pantalla"
+    },
+    {
+      "id": 120,
+      "nombre": "Portátil Ultraligero 14\"",
+      "precio": 899.99,
+      "stock": 10,
+      "categoria": "laptop"
+    },
+    {
+      "id": 121,
+      "nombre": "Disco Duro Externo 2TB",
+      "precio": 89.99,
+      "stock": 75,
+      "categoria": "almacenamiento"
+    },
+    {
+      "id": 122,
+      "nombre": "Auriculares Bluetooth Deportivos",
+      "precio": 49.99,
+      "stock": 110,
+      "categoria": "audio"
+    },
+    {
+      "id": 123,
+      "nombre": "Impresora Multifunción Color",
+      "precio": 199.99,
+      "stock": 25,
+      "categoria": "impresoras"
+    },
+    {
+      "id": 124,
+      "nombre": "Router Mesh WiFi 6",
+      "precio": 249.99,
+      "stock": 22,
+      "categoria": "redes"
+    },
+    {
+      "id": 125,
+      "nombre": "Tarjeta Gráfica RTX 4070",
+      "precio": 599.99,
+      "stock": 8,
+      "categoria": "componentes"
+    },
+    {
+      "id": 126,
+      "nombre": "Webcam 4K Ultra HD",
+      "precio": 129.99,
+      "stock": 55,
+      "categoria": "periférico"
+    }
+  ]
+}
